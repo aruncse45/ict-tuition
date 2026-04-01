@@ -23,12 +23,14 @@ A modern, feature-rich starting point for Next.js 15+ projects with TypeScript, 
 ### Installation
 
 1. Clone the repository:
+
    ```bash
    git clone git@github.com:aruncse45/nextjs-frontend-boilerplate.git
    cd nextjs-boilerplate
    ```
 
 2. Install dependencies:
+
    ```bash
    npm install
    # or
@@ -38,6 +40,7 @@ A modern, feature-rich starting point for Next.js 15+ projects with TypeScript, 
    ```
 
 3. Run the development server:
+
    ```bash
    npm run dev
    # or
