@@ -14,7 +14,6 @@ export default function AboutSection() {
     <section id="about" className="bg-white py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid items-center gap-12 lg:grid-cols-2">
-          {/* Photo */}
           <div className="flex justify-center">
             <div className="relative">
               <div className="relative h-72 w-72 overflow-hidden rounded-2xl shadow-lg sm:h-80 sm:w-80">
@@ -25,15 +24,12 @@ export default function AboutSection() {
                   className="object-cover object-top"
                 />
               </div>
-              {/* Experience badge */}
               <div className="absolute -right-4 -bottom-4 rounded-xl bg-blue-600 px-4 py-3 text-white shadow-lg">
                 <div className="text-2xl font-bold">6+</div>
                 <div className="text-xs">Years in Tech</div>
               </div>
             </div>
           </div>
-
-          {/* Content */}
           <div>
             <p className="mb-2 text-sm font-semibold tracking-wider text-blue-600 uppercase">
               About Me
@@ -63,8 +59,6 @@ export default function AboutSection() {
                 world.
               </p>
             </div>
-
-            {/* Qualifications */}
             <ul className="mt-8 space-y-3">
               {QUALIFICATIONS.map((q) => (
                 <li
